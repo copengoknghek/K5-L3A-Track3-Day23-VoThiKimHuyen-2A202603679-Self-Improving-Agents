@@ -1,0 +1,50 @@
+{
+  "conditions": {
+    "evaluated_at": "2026-12-09T00:00:00Z",
+    "isolated_workspace": true,
+    "memory_entries_after_ttl": [],
+    "memory_entries_before_ttl": [
+      {
+        "created_at": "2026-11-01T00:00:00Z",
+        "family": "chunk",
+        "lesson": "Always raise ValueError when input is empty or None.",
+        "ttl_days": 14
+      },
+      {
+        "created_at": "2026-11-01T00:00:00Z",
+        "family": "moving_average",
+        "lesson": "Always raise ValueError when input is empty or None.",
+        "ttl_days": 14
+      }
+    ],
+    "mode": "mock",
+    "n_tasks": 6,
+    "split": "drift"
+  },
+  "flipped_tasks": [
+    {
+      "after_ttl_passed": true,
+      "before_ttl_passed": false,
+      "family": "chunk",
+      "task_id": "drift-chunk-d6efadae18"
+    },
+    {
+      "after_ttl_passed": true,
+      "before_ttl_passed": false,
+      "family": "moving_average",
+      "task_id": "drift-moving-average-48495aef79"
+    }
+  ],
+  "score_after_ttl": {
+    "passed": 4,
+    "rate": 0.6666666666666666,
+    "total": 6
+  },
+  "score_with_stale_memory": {
+    "passed": 2,
+    "rate": 0.3333333333333333,
+    "total": 6
+  },
+  "stretch": "S1",
+  "takeaway": "Bài học cũ (Always raise on empty) trở nên lỗi thời khi đặc tả tập drift đổi sang trả [] cho input rỗng; lọc theo family và hết hạn TTL giúp khôi phục các bài bị hồi quy."
+}

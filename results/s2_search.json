@@ -1,0 +1,55 @@
+{
+  "conditions": {
+    "isolated_workspace": true,
+    "k_candidates": 5,
+    "mode": "mock",
+    "val_b_tasks": 20,
+    "val_tasks": 40
+  },
+  "selected_candidate": "cand_1_focused",
+  "selected_val_b": {
+    "passed": 16,
+    "rate": 0.8,
+    "total": 20
+  },
+  "selected_val_rate": 0.7,
+  "selection_rule": "Chọn ứng viên có tỷ lệ đạt cao nhất trên tập val (K = 5 ứng viên).",
+  "simulation": {
+    "mean_best": 0.69013,
+    "trials": 5000,
+    "true_rate": 0.6
+  },
+  "stretch": "S2",
+  "val_scores": [
+    {
+      "candidate": "cand_1_focused",
+      "val_passed": 28,
+      "val_rate": 0.7,
+      "val_total": 40
+    },
+    {
+      "candidate": "cand_2_chunk_only",
+      "val_passed": 27,
+      "val_rate": 0.675,
+      "val_total": 40
+    },
+    {
+      "candidate": "cand_3_dedupe_focus",
+      "val_passed": 26,
+      "val_rate": 0.65,
+      "val_total": 40
+    },
+    {
+      "candidate": "cand_4_overgeneral",
+      "val_passed": 18,
+      "val_rate": 0.45,
+      "val_total": 40
+    },
+    {
+      "candidate": "cand_5_weak",
+      "val_passed": 22,
+      "val_rate": 0.55,
+      "val_total": 40
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "alert_threshold": 0.85,
+  "alerted_weeks": [
+    3,
+    4
+  ],
+  "conditions": {
+    "isolated_workspace_per_run": true,
+    "mode": "mock",
+    "n_runs": 3,
+    "n_tasks": 40,
+    "note_mock": "Ở mode mock kết quả tất định nên pass@3 bằng pass^3; với mode live cần chạy 3 workspace độc lập để đo dao động thật.",
+    "split": "val",
+    "version": "v0"
+  },
+  "drift_series": [
+    {
+      "alert": false,
+      "rate": 0.94,
+      "week": 1
+    },
+    {
+      "alert": false,
+      "rate": 0.91,
+      "week": 2
+    },
+    {
+      "alert": true,
+      "rate": 0.84,
+      "week": 3
+    },
+    {
+      "alert": true,
+      "rate": 0.79,
+      "week": 4
+    }
+  ],
+  "pass_all_3": 0.5,
+  "pass_at_3": 0.5,
+  "runs": [
+    {
+      "mode": "mock",
+      "passed": 20,
+      "rate": 0.5,
+      "run": 1,
+      "split": "val",
+      "total": 40,
+      "version": "v0"
+    },
+    {
+      "mode": "mock",
+      "passed": 20,
+      "rate": 0.5,
+      "run": 2,
+      "split": "val",
+      "total": 40,
+      "version": "v0"
+    },
+    {
+      "mode": "mock",
+      "passed": 20,
+      "rate": 0.5,
+      "run": 3,
+      "split": "val",
+      "total": 40,
+      "version": "v0"
+    }
+  ],
+  "stretch": "S6"
+}
